@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 
+
 test.beforeEach("/", async ({ page }) => { // page - represents the browser page object that allows you to interact with the web page.
     
     
@@ -28,6 +29,7 @@ test('F-02 Checkboxes: check and uncheck', async ({ page }) => {
   await page.getByRole('checkbox').nth(0).check(); // tick checkbox 1
   await page.getByRole('checkbox').nth(1).uncheck(); // untick checkbox 2
   await expect(page.getByRole('checkbox').nth(0)).toBeChecked(); // checkbox 1 is now checked
-  await expect(page.getByRole('checkbox').nth(1)).not.toBeChecked(); // checkbox 2 is now unchecked
+  await expect(page.getByRole('checkbox').nth(1)).not.toBeChecked(); // checkbox 2 is empty.
+
 });
 
