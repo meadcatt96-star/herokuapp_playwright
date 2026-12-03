@@ -25,7 +25,7 @@ test('F-12 File Upload: upload without a file shows a validation message (known 
   test.fail(); 
   
 
-  const responsePromise = page.waitForResponse('/upload'); // start listening for the upload.
+  const responsePromise = page.waitForResponse('**/upload'); // start listening for the upload.
   
   //  means “any address ending with /upload”.
 
